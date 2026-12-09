@@ -1,20 +1,20 @@
 {
-  "name": "owlready2",
-  "package": "owlready2",
-  "version": "1.0.0",
-  "title": "مكتبة owlready2 — مكتبة owlready2 للغة APL للغة APL",
-  "description": "مكتبة owlready2 للغة APL. كلمات عربية للغة APL تلف حزمة owlready2.",
-  "entry": "owlready2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "owlready2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "owlready2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-owlready2"
+ "name": "owlready2",
+ "package": "owlready2",
+ "version": "1.0.0",
+ "title": "مكتبة owlready2 للغة APL",
+ "description": "مكتبة owlready2 للغة APL. كلمات عربية للغة APL تلف حزمة owlready2.",
+ "entry": "owlready2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "owlready2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "owlready2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-owlready2"
 }
