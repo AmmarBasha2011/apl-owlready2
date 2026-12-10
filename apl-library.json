@@ -3,7 +3,7 @@
  "package": "owlready2",
  "version": "1.0.0",
  "title": "مكتبة owlready2 للغة APL",
- "description": "مكتبة owlready2 للغة APL. كلمات عربية للغة APL تلف حزمة owlready2.",
+ "description": "برمجة الأنطولوجيات بصيغة OWL بأسماء عربية: التحميل والتعديل والحفظ.",
  "entry": "owlready2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
